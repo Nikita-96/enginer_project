@@ -2,6 +2,6 @@
 pet_project_earthquake
 
 
-'''bash
+```bash
 python -m venv venv
-'''
+```
